@@ -7,3 +7,13 @@ Repository: [Github](https://github.com/ddmxsr/ar-ryhm)
 Test site: [Link](https://ddmxsr.github.io/ar-ryhm/)
 
 Live site: [Link](http://kodu.ut.ee/~ddmxsr/index.html)
+
+# Teammates
+
+Deniss Denissov - 1 rühm
+email: deniss.denissov@ut.ee
+
+Roland Novoseltsev
+
+Karl-Hendrik Veidenberg
+
