@@ -4,7 +4,7 @@ Jira Kanban board: [Jira](https://ddmxsr.atlassian.net/secure/RapidBoard.jspa?pr
 
 Repository: [Github](https://github.com/ddmxsr/ar-ryhm)
 
-Test site: [Link](https://ddmxsr.github.io/ar-ryhm/)
+Test site: [Link](https://ddmxsr.github.io/ar-ryhm/index.html)
 
 Live site: [Link](http://kodu.ut.ee/~ddmxsr/index.html)
 
