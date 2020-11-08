@@ -10,10 +10,9 @@ Live site: [Link](http://kodu.ut.ee/~ddmxsr/index.html)
 
 # Teammates
 
-Deniss Denissov - 1 rühm
-email: deniss.denissov@ut.ee
+* Deniss Denissov - 1 rühm email: deniss.denissov@ut.ee
 
-Roland Novoseltsev
+* Roland Novoseltsev
 
-Karl-Hendrik Veidenberg
+* Karl-Hendrik Veidenberg
 
