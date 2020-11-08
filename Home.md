@@ -1,1 +1,7 @@
-Welcome to the ar-ryhm wiki!
+# Project related links
+
+Jira Kanban board: [Jira](https://ddmxsr.atlassian.net/secure/RapidBoard.jspa?projectKey=AGVR&rapidView=1&atlOrigin=eyJpIjoiYmQ1OGJlNjBjZWI5NDFlN2JjMzg3OTEwNzk2ODc0MjQiLCJwIjoiaiJ9)
+
+Repository: [Github](https://github.com/ddmxsr/ar-ryhm)
+
+Test site: [Site](https://ddmxsr.github.io/ar-ryhm/)
