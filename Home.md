@@ -12,7 +12,7 @@ Live site: [Link](http://kodu.ut.ee/~ddmxsr/index.html)
 
 * Deniss Denissov (1 rühm) - email: deniss.denissov@ut.ee
 
-* Roland Novoseltsev
+* Roland Novoseltsev - email: roland.novoseltsev2@gmail.com
 
-* Karl-Hendrik Veidenberg
+* Karl-Hendrik Veidenberg - email: karlhendrik01@gmail.com
 
